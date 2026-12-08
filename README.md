@@ -16,50 +16,40 @@ environment:
 uv sync
 ```
 
-Run an exercise from the repository root with `uv run`. For example:
+Run an exercise from the repository root with `uv run`:
 
 ```shell
 uv run python day-01/hello_world/main.py
 uv run python day-01/hello_world/hello_llm.py
+uv run python day-03/main.py
 ```
 
 For the Day 1 LLM example, copy `day-01/.env.example` to `day-01/.env` and add
 your Groq API key. Keep `.env` files private; they are ignored by Git.
 
-## Daily exercises
+## Daily exercise index
 
-### Day 1: Python basics and Groq LLM
+| Day | Topic | Entry point |
+| --- | --- | --- |
+| [Day 1](day-01/) | Python basics and Groq LLM | `day-01/hello_world/main.py` |
+| [Day 2](day-02/) | Python lists and dictionaries | `day-02/` |
+| [Day 3](day-03/) | Python modules, imports, functions, and types | `day-03/main.py` |
 
-- `day-01/hello_world/main.py` - prints a hello-world message.
-- `day-01/hello_world/hello_llm.py` - sends prompts to a Groq-hosted language
-  model.
-
-### Day 2: Python lists and dictionaries
-
-- `day-02/shopping_list.py` - demonstrates common list operations.
-- `day-02/grades_list.py` - uses index lookup, statistics, and filtering for
-  a list of scores.
-- `day-02/students_profile_dict.py` - demonstrates dictionary create, read,
-  update, delete, and iteration operations.
-- `day-02/word_counter_dict.py` - splits text and counts word frequencies.
-- `day-02/list_of_dicts.py` - prints structured data from a list of user
-  dictionaries.
-
-Run all Day 2 exercises from the repository root:
+Replace `day-NN` with the desired exercise folder and run its Python file:
 
 ```shell
-uv run python day-02/shopping_list.py
-uv run python day-02/grades_list.py
-uv run python day-02/students_profile_dict.py
-uv run python day-02/word_counter_dict.py
-uv run python day-02/list_of_dicts.py
+uv run python day-NN/path/to/script.py
 ```
 
 ## Adding daily exercises
 
-Create a folder for the new day (for example, `day-02/`) and put that day's
-scripts or task folders inside it. Use the same `uv run` command pattern; you
+Create a new folder for each day, for example `day-04/`, and place that day's
+scripts or task folders inside it. Use the shared `uv run` command pattern; you
 do not need a separate environment for each day.
+
+After adding a day, add one row to the **Daily exercise index** table. If the
+day includes setup or run instructions that do not fit in the table, add a
+short `README.md` inside that day's folder.
 
 If an exercise needs a new dependency, add it from the repository root:
 
