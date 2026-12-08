@@ -11,13 +11,13 @@ example that sends a prompt to a language model through the Groq API.
 
 ## Setup
 
-From this directory, install the project dependencies:
+From the repository root, install the shared project dependencies:
 
 ```shell
 uv sync
 ```
 
-Create a `.env` file in this directory and add your Groq API key:
+Create `day-01/.env` and add your Groq API key:
 
 ```dotenv
 GROQ_API_KEY=your_groq_api_key
@@ -30,13 +30,13 @@ Keep the `.env` file private; do not commit API keys.
 Run the basic hello-world script:
 
 ```shell
-uv run python main.py
+uv run python day-01/hello_world/main.py
 ```
 
 Run the interactive LLM example:
 
 ```shell
-uv run python hello_llm.py
+uv run python day-01/hello_world/hello_llm.py
 ```
 
 Enter a prompt when asked. The example uses the `openai/gpt-oss-20b` model
@@ -47,4 +47,5 @@ through Groq.
 - `main.py` — prints a basic hello-world message.
 - `hello_llm.py` — loads the API key from `.env`, prompts for input, and prints
   the model's response.
-- `pyproject.toml` and `uv.lock` — declare and lock the project dependencies.
+- Root `pyproject.toml` and `uv.lock` — declare and lock dependencies shared
+  by all daily exercises.
