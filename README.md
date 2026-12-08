@@ -26,6 +26,35 @@ uv run python day-01/hello_world/hello_llm.py
 For the Day 1 LLM example, copy `day-01/.env.example` to `day-01/.env` and add
 your Groq API key. Keep `.env` files private; they are ignored by Git.
 
+## Daily exercises
+
+### Day 1: Python basics and Groq LLM
+
+- `day-01/hello_world/main.py` - prints a hello-world message.
+- `day-01/hello_world/hello_llm.py` - sends prompts to a Groq-hosted language
+  model.
+
+### Day 2: Python lists and dictionaries
+
+- `day-02/shopping_list.py` - demonstrates common list operations.
+- `day-02/grades_list.py` - uses index lookup, statistics, and filtering for
+  a list of scores.
+- `day-02/students_profile_dict.py` - demonstrates dictionary create, read,
+  update, delete, and iteration operations.
+- `day-02/word_counter_dict.py` - splits text and counts word frequencies.
+- `day-02/list_of_dicts.py` - prints structured data from a list of user
+  dictionaries.
+
+Run all Day 2 exercises from the repository root:
+
+```shell
+uv run python day-02/shopping_list.py
+uv run python day-02/grades_list.py
+uv run python day-02/students_profile_dict.py
+uv run python day-02/word_counter_dict.py
+uv run python day-02/list_of_dicts.py
+```
+
 ## Adding daily exercises
 
 Create a folder for the new day (for example, `day-02/`) and put that day's
