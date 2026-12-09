@@ -22,6 +22,7 @@ Run an exercise from the repository root with `uv run`:
 uv run python day-01/hello_world/main.py
 uv run python day-01/hello_world/hello_llm.py
 uv run python day-03/main.py
+uv run python day-04/main.py
 ```
 
 For the Day 1 LLM example, copy `day-01/.env.example` to `day-01/.env` and add
@@ -34,6 +35,7 @@ your Groq API key. Keep `.env` files private; they are ignored by Git.
 | [Day 1](day-01/) | Python basics and Groq LLM | `day-01/hello_world/main.py` |
 | [Day 2](day-02/) | Python lists and dictionaries | `day-02/` |
 | [Day 3](day-03/) | Python modules, imports, functions, and types | `day-03/main.py` |
+| [Day 4](day-04/) | Bank account class and custom exceptions | `day-04/main.py` |
 
 Replace `day-NN` with the desired exercise folder and run its Python file:
 
