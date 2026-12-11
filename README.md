@@ -23,10 +23,26 @@ uv run python day-01/hello_world/main.py
 uv run python day-01/hello_world/hello_llm.py
 uv run python day-03/main.py
 uv run python day-04/main.py
+uv run python day-05/main.py
 ```
 
 For the Day 1 LLM example, copy `day-01/.env.example` to `day-01/.env` and add
 your Groq API key. Keep `.env` files private; they are ignored by Git.
+
+The Day 5 LLM summary also requires `GROQ_API_KEY`. Add it to a root `.env`
+file:
+
+```dotenv
+GROQ_API_KEY=your-api-key
+```
+
+When running Day 5 from the repository root, this command creates
+`employees.csv`, filters the Finance department, and prints an LLM-generated
+headcount summary:
+
+```shell
+uv run python day-05/main.py
+```
 
 ## Daily exercise index
 
@@ -36,6 +52,7 @@ your Groq API key. Keep `.env` files private; they are ignored by Git.
 | [Day 2](day-02/) | Python lists and dictionaries | `day-02/` |
 | [Day 3](day-03/) | Python modules, imports, functions, and types | `day-03/main.py` |
 | [Day 4](day-04/) | Bank account class and custom exceptions | `day-04/main.py` |
+| [Day 5](day-05/) | Fake employee CSV generation and Groq summary | `day-05/main.py` |
 
 Replace `day-NN` with the desired exercise folder and run its Python file:
 

@@ -5,6 +5,7 @@ description = "Daily Python and AI engineering learning exercises"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
+    "faker>=40.69.0",
     "groq>=1.7.0",
     "openai>=3.61.0",
     "python-dotenv>=1.2.4",
