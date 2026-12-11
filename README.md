@@ -24,6 +24,7 @@ uv run python day-01/hello_world/hello_llm.py
 uv run python day-03/main.py
 uv run python day-04/main.py
 uv run python day-05/main.py
+uv run python day-06/main.py
 ```
 
 For the Day 1 LLM example, copy `day-01/.env.example` to `day-01/.env` and add
@@ -44,6 +45,15 @@ headcount summary:
 uv run python day-05/main.py
 ```
 
+The Day 6 leave-count exercise reads JSON request files from
+`day-06/leave_requests/`, validates each file independently, and writes valid
+requests with their weekday leave count to `day-06/output/leave_calc.json`.
+Unreadable JSON and missing required keys are reported separately:
+
+```shell
+uv run python day-06/main.py
+```
+
 ## Daily exercise index
 
 | Day | Topic | Entry point |
@@ -53,6 +63,7 @@ uv run python day-05/main.py
 | [Day 3](day-03/) | Python modules, imports, functions, and types | `day-03/main.py` |
 | [Day 4](day-04/) | Bank account class and custom exceptions | `day-04/main.py` |
 | [Day 5](day-05/) | Fake employee CSV generation and Groq summary | `day-05/main.py` |
+| [Day 6](day-06/) | JSON leave-request validation and weekday calculation | `day-06/main.py` |
 
 Replace `day-NN` with the desired exercise folder and run its Python file:
 
