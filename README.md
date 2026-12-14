@@ -25,6 +25,7 @@ uv run python day-03/main.py
 uv run python day-04/main.py
 uv run python day-05/main.py
 uv run python day-06/main.py
+uv run python day-07/basic_api/src/basic_api/__init__.py
 ```
 
 For the Day 1 LLM example, copy `day-01/.env.example` to `day-01/.env` and add
@@ -64,6 +65,7 @@ uv run python day-06/main.py
 | [Day 4](day-04/) | Bank account class and custom exceptions | `day-04/main.py` |
 | [Day 5](day-05/) | Fake employee CSV generation and Groq summary | `day-05/main.py` |
 | [Day 6](day-06/) | JSON leave-request validation and weekday calculation | `day-06/main.py` |
+| [Day 7](day-07/basic_api/) | Basic HTTP API calls and exception handling | `day-07/basic_api/src/basic_api/__init__.py` |
 
 Replace `day-NN` with the desired exercise folder and run its Python file:
 
